@@ -1,0 +1,697 @@
+/* Theme variables are loaded from themes/dynamic_theme.tcss */
+/* Do not define them here - let the theme manager control them */
+
+Screen {
+    background: $background;
+    color: $foreground;
+    padding: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+$surface-light: #6272a4; /* Fallback */
+
+/* 1. Header Area */
+ApplicationHeader {
+    height: 2;
+    dock: top;
+    layout: vertical;
+    background: $surface;
+    color: $primary;
+}
+
+#header-title {
+    width: 100%;
+    height: 1;
+    text-align: center;
+    color: $primary;
+    text-style: bold;
+    padding: 0;
+    margin: 0;
+}
+
+#header-status-area {
+    width: 100%;
+    height: 1;
+    align: center middle;
+    padding: 0;
+    margin: 0;
+}
+
+.status-bucket {
+    width: auto;
+    margin: 0 1;
+    align: left middle;
+}
+
+.status-bucket-symbol {
+    width: 2;
+    text-style: bold;
+}
+
+.status-bucket-icons {
+    width: auto;
+    padding-left: 1;
+}
+
+.header-mini-icon {
+    width: auto;
+    margin: 0 1;
+    padding: 0 1;
+    background: $surface-light;
+    color: $foreground;
+}
+.header-btn {
+    border: none;
+    background: transparent;
+    height: 1;
+    width: auto;
+    min-width: 0;
+    padding: 0 1;
+    color: $foreground;
+    text-style: none;
+}
+
+.header-btn:hover {
+    background: $surface;
+    color: $accent;
+    text-style: bold underline;
+}
+
+.header-warn {
+    color: $error;
+    text-style: bold;
+}
+
+.header-ok {
+    color: $success;
+}
+
+.status-condensed {
+    /* Deprecated, buttons used now */
+    display: none;
+}
+
+/* 2. Sidebar */
+#sidebar {
+    dock: left;
+    width: 40;
+    background: $surface;
+    border-right: solid $primary-background;
+    padding: 0;
+}
+
+#sidebar.collapsed {
+    display: none;
+}
+
+/* Header removed */
+
+.nav-item {
+    height: auto;
+    width: 100% !important;
+    padding: 0 1; /* Tighten horizontal padding */
+    margin: 0;
+    
+    /* FORCE Strict Left Alignment */
+    text-align: left !important;
+    content-align: left middle !important;
+    
+    color: $foreground;
+    background: transparent;
+    border: none;
+}
+
+.nav-item:hover {
+    background: $background;
+    color: $warning;
+}
+
+.nav-item.active {
+    background: $primary;
+    color: $background;
+    text-style: bold;
+}
+
+.sidebar-section {
+    margin-top: 0;
+    padding: 0 1;
+    color: $secondary;
+    border-top: solid $primary-background;
+    text-align: left !important;
+    height: 1;
+}
+
+#playbook-list {
+    height: 1fr;
+    width: 100%;
+    margin-top: 0;
+    scrollbar-size: 1 1;
+}
+
+.pb-nav-item {
+    height: auto;
+    min-width: 100%;
+    padding: 0 1;
+    margin: 0;
+    
+    /* Alignment & Wrapping */
+    text-align: left !important;
+    content-align: left middle;
+    
+    color: $primary;
+    background: transparent;
+    border: none;
+}
+
+.pb-nav-item:hover {
+    color: $accent;
+    background: $primary-background;
+}
+
+/* 3. Main Workspace */
+#main-workspace {
+    padding: 0; /* REMOVE PADDING */
+    background: $background;
+}
+
+/* AI Insight Panel */
+#ai-insight-panel {
+    height: auto;
+    min-height: 1; /* Shrink */
+    border: solid $primary-background;
+    background: $surface;
+    padding: 0 1;
+    margin-bottom: 0;
+}
+
+.insight-title {
+    background: $surface;
+    color: $primary;
+    offset-y: -1;
+    padding: 0 1;
+}
+
+.critical-insight {
+    color: $warning;
+    border-left: solid $warning;
+    padding-left: 1;
+    margin-top: 1;
+}
+
+/* File Panes */
+#file-panes {
+    height: 1fr;
+    margin: 0;
+}
+
+.pane {
+    width: 1fr;
+    height: 100%;
+    border: solid $primary-background;
+    margin: 0;
+    background: $surface;
+}
+
+.pane.active {
+    border: solid $accent;
+}
+
+.pane-header {
+    text-align: center;
+    background: $primary-background;
+    color: $text-muted;
+    padding: 0;
+    height: 1;
+}
+
+.pane.active .pane-header {
+    background: $accent;
+    color: $background;
+    text-style: bold;
+}
+
+.file-tree {
+    height: 1fr;
+}
+
+.action-bar {
+    height: 2; /* COMPACT */
+    align: center middle;
+    background: $surface;
+    padding: 0;
+}
+
+#rename-bar {
+    height: 2;
+    background: #6272a4;
+    border: solid $secondary;
+    display: none;
+    padding: 0 1;
+}
+
+#rename-bar.visible {
+    display: block;
+}
+
+/* Bottom Split */
+#bottom-split {
+    height: 1fr;
+}
+
+/* Dashboard Tabs */
+TabbedContent {
+    height: 1fr;
+    margin-top: 1;
+}
+
+TabPane {
+    height: 1fr;
+    padding: 1;
+}
+
+#overview-stats {
+    padding: 1;
+    background: $surface;
+    border: solid $primary-background;
+}
+
+.panel-title {
+    color: $accent;
+    text-style: bold;
+}
+
+.hardware-tree {
+    height: 1fr;
+    padding: 1;
+    overflow-y: scroll;
+    background: $surface;
+    border: solid $primary-background;
+}
+
+.sub-action-bar {
+    height: 3;
+    padding: 0 1;
+    background: $surface;
+    border-bottom: solid $primary-background;
+    margin-bottom: 1;
+}
+
+.sub-action-bar Button {
+    margin-right: 1;
+    min-width: 15;
+}
+
+.hw-detail-line {
+    padding-left: 1;
+    height: auto;
+    text-wrap: wrap;
+    color: $text;
+}
+
+.hw-separator {
+    color: $text-muted;
+    opacity: 0.3;
+    margin: 1 0;
+}
+
+.os-entry {
+    color: $foreground;
+}
+
+.os-entry.failing {
+    color: $error;
+}
+
+/* Footer */
+Footer {
+    background: $surface;
+    color: $foreground;
+    dock: bottom;
+    height: 1;
+}
+
+/* Additional styling */
+Button {
+    background: $surface;
+    color: $foreground;
+    border: none;
+    height: 1;
+    min-width: 8;
+    margin: 0 1;
+}
+
+Button:hover {
+    background: $background;
+    color: $accent;
+}
+
+Button:focus {
+    background: $primary;
+    color: $background;
+    text-style: bold;
+}
+
+/* Settings Screen */
+.settings-container {
+    padding: 1;
+}
+
+.setting-row {
+    height: 3;
+    margin-bottom: 1;
+    align: left middle;
+}
+
+.setting-label {
+    width: 16;
+    height: 1;
+    content-align: left middle;
+    color: $secondary;
+}
+
+.setting-row Button, .setting-row Select {
+    height: 3;
+}
+
+.action-row {
+    height: 3;
+    margin-top: 1;
+}
+
+.divider {
+    color: $text-muted;
+    margin: 1 0;
+}
+
+Select {
+    width: 40;
+}
+
+.shortcuts-help {
+    background: $primary-background;
+    color: $accent;
+    text-style: bold;
+    padding: 0 1;
+    margin-bottom: 1;
+}
+
+/* 5. Directory Tree Spacing */
+DirectoryTree {
+    background: $background;
+    color: $foreground;
+    border: none;
+    padding: 0;
+}
+
+DirectoryTree > .directory-tree--folder {
+    color: $secondary;
+    text-style: bold;
+}
+
+DirectoryTree > .directory-tree--file {
+    color: $foreground;
+}
+
+DirectoryTree:focus {
+    border: solid $primary;
+    background: $surface;
+}
+
+DirectoryTree > .directory-tree--cursor {
+    background: $primary;
+    color: $background;
+    text-style: bold;
+}
+
+/* Text Editor Styles */
+TextArea {
+    background: $background;
+    color: $foreground;
+    border: solid $surface;
+}
+
+TextArea:focus {
+    border: solid $primary;
+}
+
+TextArea > .text-area--cursor {
+    background: $accent;
+    color: $background;
+}
+
+TextArea > .text-area--selection {
+    background: $primary-background;
+}
+
+.editor-header {
+    background: $surface;
+    color: $accent;
+    text-style: bold;
+    padding: 0 1;
+    border-bottom: solid $primary;
+}
+
+/* Drag & Drop Toggle Styles */
+.drag-toggle-bar {
+    height: 3;
+    background: $surface;
+    padding: 0 1;
+    color: $text-muted;
+    border-bottom: solid $surface-light;
+}
+
+.drag-toggle-bar Label {
+    padding: 0 1;
+}
+
+.drag-toggle-bar Switch {
+    background: $surface-light;
+}
+
+.drag-toggle-bar Switch > .switch--slider {
+    background: $primary;
+}
+
+.drag-toggle-bar Switch.-on > .switch--slider {
+    background: $accent;
+}
+
+/* Network Configuration Specifics */
+.net-header {
+    text-align: center;
+    text-style: bold;
+    padding: 1;
+    background: $surface;
+    color: $success;
+    border-bottom: solid $success;
+}
+
+#network-list {
+    height: 1fr;
+    border: solid $primary-background;
+    background: $surface;
+    margin: 1 0;
+}
+
+#network-list ListItem {
+    padding: 0 1;
+}
+
+#network-list ListItem:hover {
+    background: $surface-light;
+    color: $accent;
+}
+
+#network-list ListItem.--highlight {
+    background: $primary;
+    color: $background;
+    text-style: bold;
+}
+
+#wifi-form {
+    height: auto;
+    padding: 1;
+    background: $surface-light;
+    border: solid $primary-background;
+    margin-top: 1;
+}
+
+.input-row {
+    height: 3;
+    align: left middle;
+}
+
+.input-label {
+    width: 8;
+    color: $secondary;
+    text-style: bold;
+}
+
+#wifi-form Input {
+    width: 1fr;
+}
+
+/* Unlock Dialog Styles */
+#unlock-dialog {
+    width: 60;
+    height: auto;
+    background: $surface;
+    border: thick $warning;
+    padding: 1 2;
+    align: center middle;
+}
+
+#unlock-title {
+    color: $warning;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#unlock-buttons {
+    margin-top: 1;
+    height: 3;
+    align: right middle;
+}
+
+#unlock-buttons Button {
+    margin-left: 1;
+}
+
+/* AI Action Row */
+.ai-action-row {
+    margin-top: 1;
+    align: right middle;
+    height: 3;
+}
+
+.ai-mini-btn {
+    height: 1;
+    border: none;
+    background: $primary-darken-2;
+    color: $accent;
+    margin-left: 1;
+    min-width: 14;
+}
+
+.ai-mini-btn:hover {
+    background: $accent;
+    color: $surface;
+}
+
+/* Universal Selection Highlight */
+Static:focus, Label:focus {
+    background: $primary-background;
+    color: $accent;
+    text-style: bold;
+}
+
+/* Startup Registry & Logs */
+#list-view, #log-view {
+    height: 1fr;
+}
+
+#filter-bar {
+    height: 3;
+    padding: 0 1;
+    align: left middle;
+    background: $surface;
+    border-bottom: solid $primary;
+}
+
+#filter-bar Label {
+    margin-right: 1;
+    color: $text-muted;
+}
+
+.mini-btn {
+    min-width: 4;
+    height: 1;
+    margin-right: 1;
+    border: none;
+    padding: 0 1;
+}
+
+#registry-table {
+    height: 1fr;
+    border: none;
+}
+
+.log-task-header {
+    text-align: center;
+    text-style: bold;
+    color: $accent;
+    background: $surface;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+#log-content {
+    height: 1fr;
+    padding: 1 2;
+    background: $background;
+}
+
+.log-actions {
+    height: 3;
+    padding: 0 1;
+    align: right middle;
+    background: $surface;
+    border-top: solid $primary;
+}
+
+.hidden {
+    display: none;
+}
+
+/* AI Fix Modal */
+#modal-container {
+    width: 60;
+    height: auto;
+    background: $surface;
+    border: thick $success;
+    padding: 2;
+    align: center middle;
+}
+
+.modal-title {
+    text-style: bold;
+    color: $success;
+    margin-bottom: 2;
+    text-align: center;
+}
+
+.modal-prompt {
+    margin-top: 2;
+    text-style: italic;
+    text-align: center;
+}
+
+.modal-buttons {
+    margin-top: 2;
+    align: center middle;
+}
+
+.modal-buttons Button {
+    margin: 0 1;
+}
+
+/* Header Alerts */
+.header-alert {
+    width: 100%;
+    text-align: center;
+    text-style: bold;
+    color: $background;
+    padding: 0 1;
+}
+
+.alert-critical {
+    background: $error;
+}
+
+.alert-warning {
+    background: $warning;
+    color: $surface;
+}

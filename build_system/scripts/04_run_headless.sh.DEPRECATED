@@ -1,0 +1,22 @@
+#!/bin/bash
+set -e
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DIST_DIR="$SCRIPT_DIR/../../dist"
+
+KERNEL="$DIST_DIR/boot/vmlinuz"
+INITRD="$DIST_DIR/initrd.img"
+
+# Run QEMU in headless mode, redirecting kernel console to serial
+# This allows the agent to capture the output via stdout
+# panic=5 ensures it reboots (and exits) on panic instead of hanging
+qemu-system-x86_64 \
+    -kernel "$KERNEL" \
+    -initrd "$INITRD" \
+    -append "console=ttyS0 rdinit=/init panic=5 vga=0x31a" \
+    -m 2G \
+    -cpu qemu64 \
+    -device virtio-vga \
+    -nographic \
+    -serial mon:stdio \
+    -device usb-ehci \
+    -device usb-tablet

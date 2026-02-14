@@ -1,0 +1,58 @@
+#!/bin/sh
+# Master Init Script (Modular Runner)
+# PID 1
+
+# 1. Setup Early Environment
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+mount -t proc none /proc 2>/dev/null  # Try early mount for busybox logic if needed
+mount -t sysfs none /sys 2>/dev/null
+
+# 2. Start Logging
+exec >/dev/console 2>&1
+echo "--- BASELINE OS BOOT STARTING (Modular V5) ---"
+echo "--- BOOT MARKER: V5 (Fixed Exit Bug) ---"
+
+# 3. Load Utils
+if [ -f /lib/boot_utils.sh ]; then
+    . /lib/boot_utils.sh
+else
+    echo "FATAL: /lib/boot_utils.sh not found!"
+    # Minimal failsafe if utils missing
+    exec /bin/sh
+fi
+
+echo "--- BOOT START $(date) ---" > "$LOG_FILE"
+set -x
+
+# 4. Run Modules
+MODULE_DIR="/etc/boot.d"
+
+if [ -d "$MODULE_DIR" ]; then
+    for script in "$MODULE_DIR"/*.sh; do
+        if [ -x "$script" ]; then
+            line=">> [MODULE] $(basename "$script")"
+            echo "$line" >> "$LOG_FILE"
+            echo "$line" > /dev/console
+            
+            # Source script in current shell context
+            # CRITICAL: Modules must NOT use 'exit'! Use 'return' or fallthrough.
+            . "$script"
+            
+            # Check return code
+            RET=$?
+            if [ $RET -ne 0 ]; then
+                echo "WARN: Module $script returned code $RET" >> "$LOG_FILE"
+            fi
+        else
+            echo "WARN: Skipping non-executable module $script" >> "$LOG_FILE"
+        fi
+    done
+else
+    failsafe "Module directory $MODULE_DIR not found!"
+fi
+
+# 5. Trap (Should not reach here if 99_launch.sh loops)
+failsafe "Init reached end of script (Unexpected)"
+
+# Backstop: Never exit PID 1
+while true; do sleep 3600; done

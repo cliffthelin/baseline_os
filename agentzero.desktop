@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Agent Zero
+Comment=Advanced AI Agent
+Exec=/home/cane/.local/bin/start_agent_zero
+Icon=/home/cane/.local/share/icons/agentzero.png
+Terminal=true
+Categories=Development;

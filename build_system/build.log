@@ -1,0 +1,567 @@
+=== 🛡️ Stage 0: Host Requirement Validation ===
+Fixing permissions for build artifacts...
+=== 🐍 Stage 0.1: Python Virtual Environment ===
+  Activating virtual environment...
+  Installing build tools (meson, ninja) into venv...
+Requirement already satisfied: pip in ./.venv/lib/python3.12/site-packages (26.0.1)
+Requirement already satisfied: meson in ./.venv/lib/python3.12/site-packages (1.10.1)
+Requirement already satisfied: ninja in ./.venv/lib/python3.12/site-packages (1.13.0)
+=== 📥 Stage 1: Fetching Remote Components ===
+Using Host Kernel to ensure module compatibility...
+Copying /boot/vmlinuz-6.17.0-14-generic to /home/cane/Projects/BASELINE_OS/build_system/scripts/../../dist/boot/vmlinuz...
+  (Standard copy failed, trying sudo...)
+Kernel ready.
+TestDisk archive present.
+Extracting TestDisk...
+Fetching GNU Ddrescue...
+Copying local ddrescue binary...
+Done.
+=== 🏗️ Stage 2: Building Core Engine (Developer Mode) ===
+=== Stage 0: Environment Cleanup ===
+  Removing previous build environment at /tmp/kmscon_build_env...
+  Workspace ready: /tmp/kmscon_build_env
+=== Stage 1: Harvesting Dependencies ===
+Get:1 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libbrotli-dev amd64 1.1.0-2build2 [353 kB]
+Get:2 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libbrotli1 amd64 1.1.0-2build2 [331 kB]
+Get:3 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libcairo2 amd64 1.18.0-3build1 [566 kB]
+Get:4 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libcairo2-dev amd64 1.18.0-3build1 [41.1 kB]
+Get:5 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libdatrie-dev amd64 0.2.13-3build1 [19.4 kB]
+Get:6 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libdatrie1 amd64 0.2.13-3build1 [19.0 kB]
+Get:7 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libegl-dev amd64 1.7.0-1build1 [18.2 kB]
+Get:8 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libegl1 amd64 1.7.0-1build1 [28.7 kB]
+Get:9 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libffi-dev amd64 3.4.6-1build1 [62.8 kB]
+Get:10 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libffi8 amd64 3.4.6-1build1 [24.7 kB]
+Get:11 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfontconfig-dev amd64 2.15.0-1.1ubuntu2 [161 kB]
+Get:12 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfontconfig1 amd64 2.15.0-1.1ubuntu2 [139 kB]
+Get:13 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfontconfig1-dev amd64 2.15.0-1.1ubuntu2 [1,840 B]
+Get:14 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfreetype-dev amd64 2.13.2+dfsg-1build3 [575 kB]
+Get:15 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfreetype6 amd64 2.13.2+dfsg-1build3 [402 kB]
+Get:16 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfribidi-dev amd64 1.0.13-3build1 [64.8 kB]
+Get:17 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libfribidi0 amd64 1.0.13-3build1 [26.1 kB]
+Get:18 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libgl1 amd64 1.7.0-1build1 [102 kB]
+Get:19 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libgles-dev amd64 1.7.0-1build1 [50.5 kB]
+Get:20 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libgles2 amd64 1.7.0-1build1 [17.1 kB]
+Get:21 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libglvnd0 amd64 1.7.0-1build1 [69.6 kB]
+Get:22 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libgraphite2-3 amd64 1.3.14-2build1 [73.0 kB]
+Get:23 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libgraphite2-dev amd64 1.3.14-2build1 [14.7 kB]
+Get:24 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libharfbuzz-dev amd64 8.3.0-2build2 [142 kB]
+Get:25 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libharfbuzz0b amd64 8.3.0-2build2 [469 kB]
+Get:26 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libpango-1.0-0 amd64 1.52.1+ds-1build1 [231 kB]
+Get:27 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libpango1.0-dev amd64 1.52.1+ds-1build1 [147 kB]
+Get:28 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libpangocairo-1.0-0 amd64 1.52.1+ds-1build1 [28.8 kB]
+Get:29 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libpangoft2-1.0-0 amd64 1.52.1+ds-1build1 [42.5 kB]
+Get:30 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libpixman-1-0 amd64 0.42.2-1build1 [279 kB]
+Get:31 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libpixman-1-dev amd64 0.42.2-1build1 [296 kB]
+Get:32 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libsepol-dev amd64 3.5-2build1 [384 kB]
+Get:33 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libsepol2 amd64 3.5-2build1 [303 kB]
+Get:34 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libthai-dev amd64 0.1.29-2build1 [26.6 kB]
+Get:35 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libthai0 amd64 0.1.29-2build1 [18.9 kB]
+Get:36 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libwayland-client0 amd64 1.22.0-2.1build1 [26.4 kB]
+Get:37 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libwayland-server0 amd64 1.22.0-2.1build1 [33.9 kB]
+Get:38 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libx11-6 amd64 2:1.8.7-1build1 [650 kB]
+Get:39 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libx11-dev amd64 2:1.8.7-1build1 [732 kB]
+Get:40 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxau-dev amd64 1:1.0.9-1build6 [9,570 B]
+Get:41 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxau6 amd64 1:1.0.9-1build6 [7,160 B]
+Get:42 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxcb-render0-dev amd64 1.15-1ubuntu2 [19.6 kB]
+Get:43 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxcb-shm0-dev amd64 1.15-1ubuntu2 [8,246 B]
+Get:44 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxcb1 amd64 1.15-1ubuntu2 [47.7 kB]
+Get:45 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxcb1-dev amd64 1.15-1ubuntu2 [85.8 kB]
+Get:46 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxdmcp-dev amd64 1:1.1.3-0ubuntu6 [26.5 kB]
+Get:47 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu6 [10.3 kB]
+Get:48 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxext-dev amd64 2:1.3.4-1build2 [83.5 kB]
+Get:49 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxext6 amd64 2:1.3.4-1build2 [30.4 kB]
+Get:50 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxft-dev amd64 2.3.6-1build1 [64.3 kB]
+Get:51 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxft2 amd64 2.3.6-1build1 [45.3 kB]
+Get:52 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxkbcommon-dev amd64 1.6.0-1build1 [56.3 kB]
+Get:53 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxkbcommon0 amd64 1.6.0-1build1 [122 kB]
+Get:54 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxrender-dev amd64 1:0.9.10-1.1build1 [26.3 kB]
+Get:55 http://us.archive.ubuntu.com/ubuntu noble/main amd64 libxrender1 amd64 1:0.9.10-1.1build1 [19.0 kB]
+Get:56 http://us.archive.ubuntu.com/ubuntu noble/main amd64 x11proto-core-dev all 2023.2-1 [2,444 B]
+Get:57 http://us.archive.ubuntu.com/ubuntu noble/main amd64 x11proto-dev all 2023.2-1 [602 kB]
+Get:58 http://us.archive.ubuntu.com/ubuntu noble/main amd64 x11proto-render-dev all 2:2023.2-1 [2,456 B]
+Get:59 http://us.archive.ubuntu.com/ubuntu noble/main amd64 x11proto-xext-dev all 2023.2-1 [2,444 B]
+Get:60 http://us.archive.ubuntu.com/ubuntu noble/universe amd64 check amd64 0.15.2-2build1 [107 kB]
+Get:61 http://us.archive.ubuntu.com/ubuntu noble/universe amd64 libsubunit-dev amd64 1.4.2-3build1 [6,174 B]
+Get:62 http://us.archive.ubuntu.com/ubuntu noble/universe amd64 libsubunit0 amd64 1.4.2-3build1 [6,552 B]
+Get:63 http://us.archive.ubuntu.com/ubuntu noble/universe amd64 libtsm-dev amd64 4.0.2-0.4 [44.2 kB]
+Get:64 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libblkid-dev amd64 2.39.3-9ubuntu6.4 [204 kB]
+Get:65 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libblkid1 amd64 2.39.3-9ubuntu6.4 [123 kB]
+Get:66 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libbz2-dev amd64 1.0.8-5.1build0.1 [33.6 kB]
+Get:67 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm-dev amd64 2.4.125-1ubuntu0.1~24.04.1 [314 kB]
+Get:68 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libdrm2 amd64 2.4.125-1ubuntu0.1~24.04.1 [41.3 kB]
+Get:69 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libexpat1 amd64 2.6.1-2ubuntu0.3 [88.0 kB]
+Get:70 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libexpat1-dev amd64 2.6.1-2ubuntu0.3 [140 kB]
+Get:71 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgbm-dev amd64 25.2.8-0ubuntu0.24.04.1 [12.7 kB]
+Get:72 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgbm1 amd64 25.2.8-0ubuntu0.24.04.1 [34.2 kB]
+Get:73 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgles2-mesa-dev amd64 25.2.8-0ubuntu0.24.04.1 [22.5 kB]
+Get:74 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libglib2.0-0t64 amd64 2.80.0-6ubuntu3.8 [1,545 kB]
+Get:75 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libglib2.0-dev amd64 2.80.0-6ubuntu3.8 [1,860 kB]
+Get:76 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libmount-dev amd64 2.39.3-9ubuntu6.4 [14.9 kB]
+Get:77 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libmount1 amd64 2.39.3-9ubuntu6.4 [134 kB]
+Get:78 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libpcre2-8-0 amd64 10.42-4ubuntu2.1 [227 kB]
+Get:79 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libpcre2-dev amd64 10.42-4ubuntu2.1 [736 kB]
+Get:80 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libpng-dev amd64 1.6.43-5ubuntu0.4 [265 kB]
+Get:81 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libpng16-16t64 amd64 1.6.43-5ubuntu0.4 [188 kB]
+Get:82 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libselinux1 amd64 3.5-2ubuntu2.1 [79.7 kB]
+Get:83 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libselinux1-dev amd64 3.5-2ubuntu2.1 [164 kB]
+Get:84 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libsystemd-dev amd64 255.4-1ubuntu8.12 [1,238 kB]
+Get:85 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libsystemd0 amd64 255.4-1ubuntu8.12 [435 kB]
+Get:86 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libudev-dev amd64 255.4-1ubuntu8.12 [22.0 kB]
+Get:87 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 libudev1 amd64 255.4-1ubuntu8.12 [177 kB]
+Get:88 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 zlib1g amd64 1:1.3.dfsg-3.1ubuntu2.1 [62.9 kB]
+Get:89 http://us.archive.ubuntu.com/ubuntu noble-updates/main amd64 zlib1g-dev amd64 1:1.3.dfsg-3.1ubuntu2.1 [894 kB]
+Fetched 17.5 MB in 3s (6,154 kB/s)
+  Fixing pkg-config paths...
+  Downloading KHR headers...
+--2026-02-09 19:13:12--  https://raw.githubusercontent.com/KhronosGroup/EGL-Registry/master/api/KHR/khrplatform.h
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 2606:50c0:8000::154, 2606:50c0:8001::154, 2606:50c0:8003::154, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|2606:50c0:8000::154|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 11131 (11K) [text/plain]
+Saving to: ‘usr/include/KHR/khrplatform.h’
+
+     0K ..........                                            100% 3.65M=0.003s
+
+2026-02-09 19:13:12 (3.65 MB/s) - ‘usr/include/KHR/khrplatform.h’ saved [11131/11131]
+
+=== Stage 2: Building Libtsm 4.4.2 ===
+--2026-02-09 19:13:12--  https://github.com/kmscon/libtsm/archive/refs/tags/v4.4.2.zip
+Resolving github.com (github.com)... 140.82.113.3
+Connecting to github.com (github.com)|140.82.113.3|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/kmscon/libtsm/zip/refs/tags/v4.4.2 [following]
+--2026-02-09 19:13:13--  https://codeload.github.com/kmscon/libtsm/zip/refs/tags/v4.4.2
+Resolving codeload.github.com (codeload.github.com)... 140.82.112.10
+Connecting to codeload.github.com (codeload.github.com)|140.82.112.10|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 180596 (176K) [application/zip]
+Saving to: ‘v4.4.2.zip’
+
+     0K .......... .......... .......... .......... .......... 28%  375K 0s
+    50K .......... .......... .......... .......... .......... 56% 1.23M 0s
+   100K .......... .......... .......... .......... .......... 85% 2.00M 0s
+   150K .......... .......... ......                          100%  396K=0.3s
+
+2026-02-09 19:13:13 (668 KB/s) - ‘v4.4.2.zip’ saved [180596/180596]
+
+The Meson build system
+Version: 1.10.1
+Source dir: /tmp/kmscon_build_env/libtsm-4.4.2
+Build dir: /tmp/kmscon_build_env/libtsm-4.4.2/build
+Build type: native build
+Project name: libtsm
+Project version: 4.4.2
+C compiler for the host machine: cc (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0")
+C linker for the host machine: cc ld.bfd 2.42
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+Run-time dependency xkbcommon found: YES 1.6.0
+Configuring config.h using configuration
+Checking if "-Wl,--version-script=..." links: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+Build targets in project: 3
+
+libtsm 4.4.2
+
+  User defined options
+    prefix: /tmp/kmscon_build_env/deps/usr
+    tests : false
+
+Found ninja-1.13.0.git.kitware.jobserver-pipe-1 at /home/cane/.local/bin/ninja
+ninja: Entering directory `/tmp/kmscon_build_env/libtsm-4.4.2/build'
+[1/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/tsm-vte-charsets.c.o
+[2/13] Compiling C object external/wcwidth/libwcwidth.a.p/wcwidth.c.o
+[3/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/.._.._external_wcwidth_wcwidth.c.o
+[4/13] Linking static target external/wcwidth/libwcwidth.a
+[5/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/tsm-render.c.o
+[6/13] Compiling C object src/shared/libshl.a.p/shl-htable.c.o
+[7/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/tsm-unicode.c.o
+[8/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/.._shared_shl-htable.c.o
+[9/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/tsm-selection.c.o
+[10/13] Linking static target src/shared/libshl.a
+[11/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/tsm-screen.c.o
+[12/13] Compiling C object src/tsm/libtsm.so.4.4.2.p/tsm-vte.c.o
+[13/13] Linking target src/tsm/libtsm.so.4.4.2
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /home/cane/.local/bin/ninja -C /tmp/kmscon_build_env/libtsm-4.4.2/build
+ninja: Entering directory `/tmp/kmscon_build_env/libtsm-4.4.2/build'
+ninja: no work to do.
+Installing src/tsm/libtsm.so.4.4.2 to /tmp/kmscon_build_env/deps/usr/lib/x86_64-linux-gnu
+Installing /tmp/kmscon_build_env/libtsm-4.4.2/src/tsm/libtsm.h to /tmp/kmscon_build_env/deps/usr/include
+Installing /tmp/kmscon_build_env/libtsm-4.4.2/build/meson-private/libtsm.pc to /tmp/kmscon_build_env/deps/usr/lib/x86_64-linux-gnu/pkgconfig
+Installing symlink pointing to libtsm.so.4.4.2 to /tmp/kmscon_build_env/deps/usr/lib/x86_64-linux-gnu/libtsm.so.4
+Installing symlink pointing to libtsm.so.4 to /tmp/kmscon_build_env/deps/usr/lib/x86_64-linux-gnu/libtsm.so
+=== Stage 3: Building KMSCON 9.3.0 with Tests ===
+--2026-02-09 19:13:14--  https://github.com/kmscon/kmscon/archive/refs/tags/v9.3.0.zip
+Resolving github.com (github.com)... 140.82.113.3
+Connecting to github.com (github.com)|140.82.113.3|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/kmscon/kmscon/zip/refs/tags/v9.3.0 [following]
+--2026-02-09 19:13:14--  https://codeload.github.com/kmscon/kmscon/zip/refs/tags/v9.3.0
+Resolving codeload.github.com (codeload.github.com)... 140.82.112.10
+Connecting to codeload.github.com (codeload.github.com)|140.82.112.10|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1311286 (1.2M) [application/zip]
+Saving to: ‘v9.3.0.zip’
+
+     0K .......... .......... .......... .......... ..........  3%  377K 3s
+    50K .......... .......... .......... .......... ..........  7% 1.16M 2s
+   100K .......... .......... .......... .......... .......... 11% 2.10M 1s
+   150K .......... .......... .......... .......... .......... 15%  794K 1s
+   200K .......... .......... .......... .......... .......... 19% 68.3M 1s
+   250K .......... .......... .......... .......... .......... 23%  771K 1s
+   300K .......... .......... .......... .......... .......... 27% 22.4M 1s
+   350K .......... .......... .......... .......... .......... 31% 83.6M 1s
+   400K .......... .......... .......... .......... .......... 35%  752K 1s
+   450K .......... .......... .......... .......... .......... 39% 80.4M 1s
+   500K .......... .......... .......... .......... .......... 42% 74.9M 1s
+   550K .......... .......... .......... .......... .......... 46% 19.3M 0s
+   600K .......... .......... .......... .......... .......... 50%  705K 0s
+   650K .......... .......... .......... .......... .......... 54% 80.0M 0s
+   700K .......... .......... .......... .......... .......... 58% 76.3M 0s
+   750K .......... .......... .......... .......... .......... 62% 11.8M 0s
+   800K .......... .......... .......... .......... .......... 66% 74.9M 0s
+   850K .......... .......... .......... .......... .......... 70%  820K 0s
+   900K .......... .......... .......... .......... .......... 74% 30.2M 0s
+   950K .......... .......... .......... .......... .......... 78% 86.1M 0s
+  1000K .......... .......... .......... .......... .......... 81% 91.4M 0s
+  1050K .......... .......... .......... .......... .......... 85% 87.8M 0s
+  1100K .......... .......... .......... .......... .......... 89% 94.4M 0s
+  1150K .......... .......... .......... .......... .......... 93% 86.9M 0s
+  1200K .......... .......... .......... .......... .......... 97% 12.4M 0s
+  1250K .......... .......... ..........                      100%  477K=0.6s
+
+2026-02-09 19:13:15 (2.05 MB/s) - ‘v9.3.0.zip’ saved [1311286/1311286]
+
+The Meson build system
+Version: 1.10.1
+Source dir: /tmp/kmscon_build_env/kmscon-9.3.0
+Build dir: /tmp/kmscon_build_env/kmscon-9.3.0/build
+Build type: native build
+Project name: kmscon
+Project version: 9.3.0
+C compiler for the host machine: cc (gcc 13.3.0 "cc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0")
+C linker for the host machine: cc ld.bfd 2.42
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 1.8.1
+Run-time dependency systemd found: YES 255
+Run-time dependency xkbcommon found: YES 1.6.0
+Run-time dependency libtsm found: YES 4.4.2
+Run-time dependency libudev found: YES 255
+Run-time dependency dl found: YES
+Run-time dependency threads found: YES
+Program python3 found: YES (/home/cane/Projects/BASELINE_OS/.venv/bin/python3)
+Run-time dependency libsystemd found: YES 255
+Run-time dependency libdrm found: YES 2.4.125
+Run-time dependency gbm found: YES 25.2.8-0ubuntu0.24.04.1
+Run-time dependency egl found: YES 1.5
+Run-time dependency glesv2 found: YES 3.2
+Run-time dependency pangoft2 found: YES 1.52.1
+Program xsltproc skipped: feature docs disabled
+Run-time dependency check found: YES 0.15.2
+Configuring config.h using configuration
+Configuring kmscon using configuration
+Configuring kmscon-launch-gui using configuration
+Configuring kmscon.service using configuration
+Configuring kmsconvt@.service using configuration
+Build targets in project: 19
+
+kmscon 9.3.0
+
+  Miscellaneous
+    multi_seat          : true
+    extra_debug         : false
+    tests               : true
+    docs                : false
+
+  Video Backends
+    video_fbdev         : true
+    video_drm2d         : true
+    video_drm3d         : true
+
+  Renderers
+    renderer_gltex      : true
+
+  Font Backends
+    font_unifont        : true
+    font_pango          : true
+
+  Session Types
+    session_dummy       : true
+    session_terminal    : true
+
+  Directories
+    prefix              : /tmp/kmscon_build_env/dest
+    libexecdir          : libexec/kmscon
+    bindir              : bin
+    sysconfdir          : etc/kmscon
+    moduledir           : lib/x86_64-linux-gnu/kmscon
+    mandir              : share/man
+    systemdsystemunitdir: lib/systemd/system
+
+  User defined options
+    docs                : disabled
+    font_pango          : enabled
+    prefix              : /tmp/kmscon_build_env/dest
+    renderer_gltex      : enabled
+    tests               : true
+    video_drm2d         : enabled
+    video_drm3d         : enabled
+    video_fbdev         : enabled
+
+Found ninja-1.13.0.git.kitware.jobserver-pipe-1 at /home/cane/.local/bin/ninja
+ninja: Entering directory `/tmp/kmscon_build_env/kmscon-9.3.0/build'
+[1/81] Generating from 'uterm_drm3d_blend.frag'
+[2/81] Generating from 'uterm_drm3d_blend.vert'
+[3/81] Compiling C object tests/test_key.p/test_key.c.o
+[4/81] Generating from 'text_gltex_atlas.vert'
+[5/81] Generating from 'uterm_drm3d_fill.vert'
+[6/81] Generating from 'uterm_drm3d_fill.frag'
+[7/81] Generating from 'text_gltex_atlas.frag'
+[8/81] Compiling C object src/mod-pango.so.p/kmscon_mod_pango.c.o
+[9/81] Generating from 'uterm_input_fallback.xkb'
+[10/81] Generating src/shl_githead.c with a custom command
+[11/81] Compiling C object src/mod-gltex.so.p/meson-generated_text_gltex_atlas.vert.bin.c.o
+[12/81] Compiling C object src/mod-gltex.so.p/meson-generated_text_gltex_atlas.frag.bin.c.o
+[13/81] Compiling C object src/libshl.a.p/meson-generated_.._shl_githead.c.o
+[14/81] Compiling C object src/genunifont.p/genunifont.c.o
+[15/81] Compiling C object src/mod-drm3d.so.p/meson-generated_uterm_drm3d_blend.vert.bin.c.o
+[16/81] Compiling C object src/libuterm.a.p/meson-generated_uterm_input_fallback.xkb.bin.c.o
+[17/81] Compiling C object src/libshl_gl.a.p/shl_gl_shader.c.o
+[18/81] Compiling C object src/libshl_gl.a.p/shl_gl_math.c.o
+[19/81] Compiling C object src/libshl.a.p/shl_module.c.o
+[20/81] Compiling C object src/mod-gltex.so.p/kmscon_mod_gltex.c.o
+[21/81] Compiling C object src/libshl.a.p/shl_log.c.o
+[22/81] Compiling C object src/mod-drm3d.so.p/meson-generated_uterm_drm3d_blend.frag.bin.c.o
+[23/81] Compiling C object external/libext-htable.a.p/htable.c.o
+[24/81] Compiling C object src/mod-drm3d.so.p/meson-generated_uterm_drm3d_fill.vert.bin.c.o
+[25/81] Compiling C object src/mod-drm3d.so.p/meson-generated_uterm_drm3d_fill.frag.bin.c.o
+[26/81] Linking target src/genunifont
+[27/81] Linking static target src/libshl.a
+[28/81] Linking static target src/libshl_gl.a
+[29/81] Linking static target external/libext-htable.a
+[30/81] Compiling C object src/libuterm.a.p/uterm_systemd.c.o
+[31/81] Generating src/unifont-bin with a custom command
+Finished:   0%  1%  2%  3%  4%  5%  6%  7%  8%  9% 10% 11% 12% 13% 14% 15% 16% 17% 18% 19% 20% 21% 22% 23% 24% 25% 26% 27% 28% 29% 30% 31% 32% 33% 34% 35% 36% 37% 38% 39% 40% 41% 42% 43% 44% 45% 46% 47% 48% 49% 50% 51% 52% 53% 54% 55% 56% 57% 58% 59% 60% 61% 62% 63% 64% 65% 66% 67% 68% 69% 70% 71% 72% 73% 74% 75% 76% 77% 78% 79% 80% 81% 82% 83% 84% 85% 86% 87% 88% 89% 90% 91% 92% 93% 94% 95% 96% 97% 98% 99%100%
+[32/81] Compiling C object src/mod-drm3d.so.p/uterm_mod_drm3d.c.o
+[33/81] Compiling C object src/libuterm.a.p/uterm_input_pointer.c.o
+[34/81] Compiling C object src/libuterm.a.p/uterm_drm2d_render.c.o
+[35/81] Compiling C object src/libuterm.a.p/uterm_drm2d_video.c.o
+[36/81] Compiling C object src/kmscon.p/font_rotate.c.o
+[37/81] Compiling C object tests/test_shl.p/test_shl.c.o
+[38/81] Compiling C object src/kmscon.p/font_8x16.c.o
+[39/81] Compiling C object src/libuterm.a.p/uterm_fbdev_render.c.o
+[40/81] Compiling C object src/mod-pango.so.p/font_pango.c.o
+[41/81] Compiling C object src/libuterm.a.p/uterm_input_uxkb.c.o
+[42/81] Compiling C object src/kmscon.p/font.c.o
+[43/81] Compiling C object src/mod-drm3d.so.p/uterm_drm3d_render.c.o
+[44/81] Linking target src/mod-pango.so
+[45/81] Linking target tests/test_shl
+[46/81] Compiling C object src/libuterm.a.p/uterm_fbdev_video.c.o
+[47/81] Compiling C object src/libuterm.a.p/uterm_input.c.o
+[48/81] Compiling C object src/libuterm.a.p/uterm_monitor.c.o
+[49/81] Compiling C object src/kmscon.p/text.c.o
+[50/81] Compiling C object src/mod-drm3d.so.p/uterm_drm3d_video.c.o
+[51/81] Compiling C object src/mod-gltex.so.p/text_gltex.c.o
+[52/81] Compiling C object src/kmscon.p/kmscon_dummy.c.o
+[53/81] Compiling C object tests/test_output.p/test_output.c.o
+[54/81] Compiling C object src/libuterm.a.p/uterm_vt.c.o
+[55/81] Compiling C object tests/test_vt.p/test_vt.c.o
+[56/81] Compiling C object src/kmscon.p/text_bbulk.c.o
+[57/81] Compiling C object src/kmscon.p/pty.c.o
+[58/81] Compiling C object src/libuterm.a.p/uterm_video.c.o
+[59/81] Linking target src/mod-gltex.so
+[60/81] Compiling C object tests/test_input.p/test_input.c.o
+[61/81] Compiling C object src/kmscon.p/kmscon_main.c.o
+[62/81] Compiling C object src/libconf.a.p/conf.c.o
+[63/81] Linking static target src/libconf.a
+[64/81] Linking target tests/test_key
+[65/81] Compiling C object src/libuterm.a.p/uterm_drm_shared.c.o
+[66/81] Compiling C object src/kmscon.p/kmscon_terminal.c.o
+[67/81] Linking static target src/libuterm.a
+[68/81] Compiling C object src/libeloop.a.p/eloop.c.o
+[69/81] Linking static target src/libeloop.a
+[70/81] Linking target tests/test_output
+[71/81] Linking target tests/test_vt
+[72/81] Linking target src/mod-drm3d.so
+[73/81] Linking target tests/test_input
+[74/81] Compiling C object src/kmscon.p/kmscon_seat.c.o
+[75/81] Compiling C object src/kmscon.p/kmscon_conf.c.o
+[76/81] Generating from 'font_unifont_data'
+[77/81] Linking target src/kmscon
+[78/81] Compiling C object src/mod-unifont.so.p/kmscon_mod_unifont.c.o
+[79/81] Compiling C object src/mod-unifont.so.p/font_unifont.c.o
+[80/81] Compiling C object src/mod-unifont.so.p/meson-generated_font_unifont_data.bin.c.o
+[81/81] Linking target src/mod-unifont.so
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /home/cane/.local/bin/ninja -C /tmp/kmscon_build_env/kmscon-9.3.0/build
+ninja: Entering directory `/tmp/kmscon_build_env/kmscon-9.3.0/build'
+[1/13] Generating src/shl_githead.c with a custom command
+Installing src/mod-drm3d.so to /tmp/kmscon_build_env/dest/lib/x86_64-linux-gnu/kmscon
+Installing src/mod-unifont.so to /tmp/kmscon_build_env/dest/lib/x86_64-linux-gnu/kmscon
+Installing src/mod-pango.so to /tmp/kmscon_build_env/dest/lib/x86_64-linux-gnu/kmscon
+Installing src/mod-gltex.so to /tmp/kmscon_build_env/dest/lib/x86_64-linux-gnu/kmscon
+Installing src/kmscon to /tmp/kmscon_build_env/dest/libexec/kmscon
+Installing /tmp/kmscon_build_env/kmscon-9.3.0/build/kmscon to /tmp/kmscon_build_env/dest/bin
+Installing /tmp/kmscon_build_env/kmscon-9.3.0/build/kmscon-launch-gui to /tmp/kmscon_build_env/dest/bin
+Installing /tmp/kmscon_build_env/kmscon-9.3.0/build/kmscon.service to /tmp/kmscon_build_env/dest/lib/systemd/system
+Installing /tmp/kmscon_build_env/kmscon-9.3.0/build/kmsconvt@.service to /tmp/kmscon_build_env/dest/lib/systemd/system
+Installing /tmp/kmscon_build_env/kmscon-9.3.0/scripts/etc/kmscon.conf.example to /tmp/kmscon_build_env/dest/etc/kmscon
+=== Stage 4: Running Tests ===
+ninja: Entering directory `/tmp/kmscon_build_env/kmscon-9.3.0/build'
+[1/4] Generating src/shl_githead.c with a custom command
+1/1 kmscon:test_shl OK              0.00s   1 subtests passed
+
+Ok:                1   
+Fail:              0   
+
+Full log written to /tmp/kmscon_build_env/kmscon-9.3.0/build/meson-logs/testlog.txt
+=== Stage 5: Updating Prebuilts ===
+  Targeting prebuilt directory: /home/cane/Projects/BASELINE_OS/build_system/prebuilt/kmscon_v9.3
+
+✅ Build and Test Complete!
+--------------------------------------------------------
+Binaries have been updated in: /home/cane/Projects/BASELINE_OS/build_system/prebuilt/kmscon_v9.3
+These will be included in the next ISO build automatically.
+--------------------------------------------------------
+=== 📦 Stage 3: Packaging RAM Disk (Initrd) ===
+=== Building Initramfs with KMSCON ===
+Copying Busybox...
+Copying Python...
+Copying App...
+Copying Documentation...
+Harvesting KMSCON...
+Using prebuilt KMSCON 9.3.0...
+Copying Shared Libraries...
+  Resloving KMSCON deps...
+  Resolving KMSCON Module deps...
+Harvesting Udevd & Udevadm...
+Copying Udev Libs...
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Harvesting Udev Helpers...
+Copying Udev Rules...
+Copying KMSCON modules/assets...
+Harvesting Recovery Tools...
+Copying Tool Libraries...
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Harvesting Terminfo...
+Harvesting Fonts...
+Installing Modular Init System...
+Harvesting Kernel Modules...
+WARNING: Module dir /lib/modules/6.17.0-14-generic/kernel/fs/squashfs not found. Skipping.
+Generating module dependencies...
+depmod: WARNING: could not open modules.builtin.modinfo at /home/cane/Projects/BASELINE_OS/build_system/scripts/../../build_system/work/initramfs/lib/modules/6.17.0-14-generic: No such file or directory
+Harvesting Recovery & Network Tools...
+=== Stage 1: Harvesting Recovery Tools ===
+  Harvesting TestDisk/PhotoRec from downloads...
+  Harvesting ddrescue (/usr/bin/ddrescue)...
+  Harvesting parted (/usr/sbin/parted)...
+  Harvesting lsblk (/usr/bin/lsblk)...
+  Harvesting fdisk (/usr/sbin/fdisk)...
+  Harvesting sfdisk (/usr/sbin/sfdisk)...
+  Harvesting wipefs (/usr/sbin/wipefs)...
+  Harvesting blkid (/usr/sbin/blkid)...
+  Harvesting cryptsetup (/usr/sbin/cryptsetup)...
+  Harvesting ntfs-3g (/usr/bin/ntfs-3g)...
+  Harvesting mount (/usr/bin/mount)...
+  Harvesting umount (/usr/bin/umount)...
+  Harvesting mkfs.vfat (/usr/sbin/mkfs.vfat)...
+  Harvesting fsck.ext4 (/usr/sbin/fsck.ext4)...
+  Harvesting fsck.fat (/usr/sbin/fsck.fat)...
+  WARNING: Tool 'xfs_repair' not found. Skipping.
+  WARNING: Tool 'btrfs' not found. Skipping.
+  Harvesting ntfsfix (/usr/bin/ntfsfix)...
+  Harvesting cfdisk (/usr/sbin/cfdisk)...
+  Harvesting grub-install (/usr/sbin/grub-install)...
+  Harvesting efibootmgr (/usr/bin/efibootmgr)...
+  WARNING: Tool 'smartctl' not found. Skipping.
+  Harvesting stress-ng (/usr/bin/stress-ng)...
+  Harvesting inxi (/usr/bin/inxi)...
+  Harvesting memtester (/usr/sbin/memtester)...
+  Harvesting clamscan (/usr/bin/clamscan)...
+  Harvesting nwipe (/usr/sbin/nwipe)...
+  WARNING: Tool 'chntpw' not found. Skipping.
+  Harvesting mdadm (/usr/sbin/mdadm)...
+  Harvesting lvm (/usr/sbin/lvm)...
+  Harvesting zpool (/usr/sbin/zpool)...
+  Harvesting zfs (/usr/sbin/zfs)...
+  Harvesting wpa_supplicant (/usr/sbin/wpa_supplicant)...
+  Harvesting wpa_passphrase (/usr/bin/wpa_passphrase)...
+  Harvesting killall (/usr/bin/killall)...
+  Harvesting ip (/usr/sbin/ip)...
+  Harvesting ping (/usr/bin/ping)...
+=== Stage 2: Creating Networking Helpers ===
+Tool Integration Complete.
+Packing initrd.img (gzip compressed)...
+543673 blocks
+Done.
+=== 📀 Stage 4: Final ISO Packaging ===
+=== 🛠️ Stage 4.1: UEFI Bootloader Preparation ===
+  Generating BOOTX64.EFI standalone loader...
+  Creating efi.img for hybrid boot...
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 0.0032479 s, 5.2 GB/s
+mkfs.fat 4.2 (2021-01-31)
+Running xorriso to generate /home/cane/Projects/BASELINE_OS/dist/baseline_os.iso...
+xorriso 1.5.6 : RockRidge filesystem manipulator, libburnia project.
+
+Drive current: -outdev 'stdio:/home/cane/Projects/BASELINE_OS/dist/baseline_os.iso'
+Media current: stdio file, overwriteable
+Media status : is blank
+Media summary: 0 sessions, 0 data blocks, 0 data,  837g free
+Added to ISO image: directory '/'='/home/cane/Projects/BASELINE_OS/build_system/work/iso_layout'
+xorriso : UPDATE :      16 files added in 1 seconds
+xorriso : UPDATE :      16 files added in 1 seconds
+xorriso : NOTE : Copying to System Area: 432 bytes from file '/usr/lib/ISOLINUX/isohdpfx.bin'
+libisofs: NOTE : Aligned image size to cylinder size by 443 blocks
+xorriso : UPDATE : Thank you for being patient. Working since 0 seconds.
+ISO image produced: 88064 sectors
+Written to medium : 88064 sectors at LBA 0
+Writing to 'stdio:/home/cane/Projects/BASELINE_OS/dist/baseline_os.iso' completed successfully.
+
+
+✅ SUCCESS: Baseline OS ISO is ready!
+📍 Location: /home/cane/Projects/BASELINE_OS/dist/baseline_os.iso
+--------------------------------------------------------
+You can now flash this to a USB drive using 'dd' or balenaEtcher.
+--------------------------------------------------------

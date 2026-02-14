@@ -1,0 +1,17 @@
+{
+    "name": "Dracula",
+    "colors": {
+        "background": "#282a36",
+        "foreground": "#f8f8f2",
+        "surface": "#44475a",
+        "surface-light": "#6272a4",
+        "primary": "#bd93f9",
+        "primary-background": "#6272a4",
+        "secondary": "#ff79c6",
+        "accent": "#8be9fd",
+        "success": "#50fa7b",
+        "warning": "#ffb86c",
+        "error": "#ff5555",
+        "text-muted": "#6272a4"
+    }
+}

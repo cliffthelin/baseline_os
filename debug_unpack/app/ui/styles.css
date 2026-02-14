@@ -1,0 +1,67 @@
+Screen {
+    background: $surface;
+    layout: vertical;
+}
+
+#dashboard-container {
+    padding: 1;
+}
+
+#status-label {
+    background: $success;
+    color: $text;
+    padding: 0;
+    width: 100%;
+    text-align: center;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+.action-bar {
+    height: 3;
+    margin-bottom: 1;
+    align: center middle;
+}
+
+Button {
+    margin: 0 1;
+}
+
+.section-title {
+    text-style: bold;
+    color: $accent;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+DiskWidget {
+    background: $panel;
+    border: solid $accent;
+    padding: 1;
+    margin-bottom: 1;
+    height: auto;
+}
+
+.disk-header {
+    text-style: bold;
+    color: $secondary;
+}
+
+.disk-model {
+    color: $text-muted;
+}
+
+.part-row {
+    color: $text;
+}
+
+/* RichLog text wrapping */
+RichLog {
+    overflow-x: hidden;
+}
+
+#chat-log,
+#term-log {
+    min-height: 10;
+    padding: 1;
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Open Code
+Comment=AI Coding Agent
+Exec=/home/cane/.opencode/bin/opencode  # Updated execution path, hopefully correct
+Icon=/home/cane/.local/share/icons/opencode.png
+Terminal=true
+Categories=Development;

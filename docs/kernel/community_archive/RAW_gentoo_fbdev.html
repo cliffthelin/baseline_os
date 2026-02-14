@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>Framebuffer - Gentoo wiki</title>
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":!1,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"8cf7614ed0d1954d16ef91a1","wgCSPNonce":!1,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":!1,"wgNamespaceNumber":0,"wgPageName":"Framebuffer","wgTitle":"Framebuffer","wgCurRevisionId":1407110,"wgRevisionId":1407110,"wgArticleId":1312,"wgIsArticle":!0,"wgIsRedirect":!1,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Video cards"],"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Framebuffer","wgRelevantArticleId":1312,"wgIsProbablyEditable":!1,"wgRelevantPageIsProbablyEditable":!1,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSCurrentAutonym":"English","wgPageFormsTargetName":null,
+"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":!1,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsCalendarValues":[],"wgPageFormsCalendarParams":[],"wgPageFormsCalendarHTML":null,"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsContLangYes":null,"wgPageFormsContLangNo":null,"wgPageFormsContLangMonths":[],"wgPageFormsHeightForMinimizingInstances":800,"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":!1,"srfFilteredConfig":null,"wgULSPosition":"personal","wgULSisCompactLinksEnabled":!0};RLSTATE={"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.pygments":"ready","mediawiki.toc.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready","ext.uls.pt":"ready","ext.srf.styles":"ready","mediawiki.skinning.interface":"ready",
+"mediawiki.skinning.content.externallinks":"ready","skins.tyrian.styles":"ready","skins.tyrian.icons":"ready"};RLPAGEMODULES=["ext.smw.tooltips","ext.smw.style","smw.entityexaminer","site","mediawiki.page.startup","mediawiki.page.ready","mediawiki.toc","ext.uls.compactlinks","ext.uls.interface"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@1hzgi",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});});</script>
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=ext.pygments%7Cext.smw.style%7Cext.smw.tooltip.styles%7Cext.uls.pt%7Cmediawiki.skinning.content.externallinks%7Cmediawiki.skinning.interface%7Cmediawiki.toc.styles%7Cskins.tyrian.icons%2Cstyles&amp;only=styles&amp;skin=tyrian"/>
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=ext.srf.styles&amp;only=styles&amp;skin=tyrian"/>
+<script async="" src="/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=tyrian"></script>
+<link rel="stylesheet" href="https://assets.gentoo.org/tyrian/bootstrap.min.css"/><link rel="stylesheet" href="https://assets.gentoo.org/tyrian/tyrian.min.css"/><style>#mw-indicator-mw-helplink {display:none;}</style>
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=tyrian"/>
+<meta name="generator" content="MediaWiki 1.35.14"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#54487a"/>
+<link rel="alternate" type="application/rdf+xml" title="Framebuffer" href="/index.php?title=Special:ExportRDF/Framebuffer&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="https://www.gentoo.org/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch_desc.php" title="Gentoo Wiki (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://wiki.gentoo.org/api.php?action=rsd"/>
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"/>
+<!--[if lt IE 9]><script src="/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Framebuffer rootpage-Framebuffer skin-tyrian action-view">	<div class="mw-jump sr-only">
+		Jump to:		<a href="#top">content</a>
+	</div>
+	<header>
+		<div class="site-title">
+			<div class="container">
+				<div class="row">
+					<div class="site-title-buttons">
+						<div class="btn-group btn-group-sm">
+							<a href="https://get.gentoo.org/" role="button" class="btn get-gentoo"><span class="fa fa-fw fa-download"></span> <strong>Get Gentoo!</strong></a>
+							<div class="btn-group btn-group-sm">
+								<a class="btn gentoo-org-sites dropdown-toggle" data-toggle="dropdown" data-target="#" href="#">
+									<span class="fa fa-fw fa-map-o"></span> <span class="hidden-xs">gentoo.org sites</span> <span class="caret"></span>
+								</a>
+								<ul class="dropdown-menu dropdown-menu-right">
+									<li><a href="https://www.gentoo.org/" title="Gentoo's main website"><span class="fa fa-home fa-fw"></span> gentoo.org</a></li>
+									<li><a href="https://wiki.gentoo.org/" title="Find and contribute documentation"><span class="fa fa-file-text-o fa-fw"></span> Wiki</a></li>
+									<li><a href="https://bugs.gentoo.org/" title="Discover and report issues with Gentoo"><span class="fa fa-bug fa-fw"></span> Bugs</a></li>
+									<li><a href="https://packages.gentoo.org/" title="Find software to install"><span class="fa fa-hdd-o fa-fw"></span> Packages</a></li>
+									<li><a href="https://forums.gentoo.org/" title="Discuss with the community"><span class="fa fa-comments-o fa-fw"></span> Forums</a></li>
+									<li class="divider"></li>
+									<li><a href="https://planet.gentoo.org/" title="Find out what's going on in the dev community"><span class="fa fa-rss fa-fw"></span> Planet</a></li>
+									<li><a href="https://archives.gentoo.org/" title="Read up on past discussions"><span class="fa fa-archive fa-fw"></span> Archives</a></li>
+									<li><a href="https://devmanual.gentoo.org/" title="Read the development guide"><span class="fa fa-book fa-fw"></span> Devmanual</a></li>
+									<li><a href="https://gitweb.gentoo.org/" title="Browse our source code in Gitweb"><span class="fa fa-code fa-fw"></span> Gitweb</a></li>
+									<li class="divider"></li>
+									<li><a href="https://infra-status.gentoo.org/" title="Get updates on the services provided by the Gentoo infra team"><span class="fa fa-server fa-fw"></span> Infra status</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="logo">
+						<a href="/" title="Back to the homepage" class="site-logo">
+							<img src="https://assets.gentoo.org/tyrian/site-logo.png"  alt="Gentoo Linux Logo" srcset="https://assets.gentoo.org/tyrian/site-logo.svg">
+						</a>
+						<span class="site-label">Wiki</span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav class="tyrian-navbar" role="navigation">
+			<div class="container">
+				<div class="row">
+					<div class="navbar-header">
+						<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-main-collapse">
+							<span class="sr-only">Toggle navigation</span>
+							<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+						</button>
+					</div>
+					<div class="collapse navbar-collapse navbar-main-collapse">
+						<ul class="nav navbar-nav">
+							<li id="n-mainpage-description"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z">Main page</a></li><li id="n-recentchanges"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li><li id="n-help"><a href="/wiki/Special:MyLanguage/Help:Contents" title="The place to find out">Help</a></li><li id="n-Contribute.21"><a href="/wiki/Gentoo_Wiki:Contributor%27s_guide">Contribute!</a></li>			<li class="dropdown">
+				<a href="/wiki/Gentoo_Wiki:Menu-Documentation" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Documentation <span class="caret"></span></a>
+				<ul class="dropdown-menu" role="menu"><li id="n-Gentoo-Handbook"><a href="/wiki/Handbook:Main_Page">Gentoo Handbook</a></li><li id="n-Gentoo-FAQ"><a href="/wiki/FAQ">Gentoo FAQ</a></li><li role="presentation" class="divider"></li><li id="n-Core-system"><a href="/wiki/Category:Core_system">Core system</a></li><li id="n-Hardware"><a href="/wiki/Category:Hardware">Hardware</a></li><li id="n-Software"><a href="/wiki/Category:Software">Software</a></li><li id="n-Desktop"><a href="/wiki/Category:Desktop">Desktop</a></li><li id="n-Server-.26-Security"><a href="/wiki/Category:Server_and_Security">Server &amp; Security</a></li><li id="n-Project-.26-Community"><a href="/wiki/Category:Project_and_Community">Project &amp; Community</a></li><li role="presentation" class="divider"></li><li id="n-Gentoo-Projects"><a href="/wiki/Project:Gentoo">Gentoo Projects</a></li>				</ul>
+			</li>						</ul>
+						<ul class="nav navbar-nav navbar-right hidden-xs">
+									<li class="dropdown">
+			<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-cog"></i> Tools <span class="caret"></span></a>
+			<ul class="dropdown-menu" role="menu">
+				<li id="t-whatlinkshere"><a href="/wiki/Special:WhatLinksHere/Framebuffer" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/wiki/Special:RecentChangesLinked/Framebuffer" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="javascript:print();" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/index.php?title=Framebuffer&amp;oldid=1407110" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/index.php?title=Framebuffer&amp;action=info" title="More information about this page">Page information</a></li><li id="t-smwbrowselink"><a href="/wiki/Special:Browse/:Framebuffer" rel="search">Browse properties</a></li>			</ul>
+		</li>
+			<li class="dropdown">
+			<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+				<span class="fa fa-user" aria-label="Personal tools"></span>
+				User				<span class="caret"></span>
+			</a>
+			<ul class="dropdown-menu" role="menu">
+				<li id="pt-uls" class="active"><a href="#" class="uls-trigger">English</a></li><li id="pt-createaccount"><a href="/index.php?title=Special:CreateAccount&amp;returnto=Framebuffer" title="You are encouraged to create an account and log in; however, it is not mandatory">Create account</a></li><li id="pt-login"><a href="/index.php?title=Special:UserLogin&amp;returnto=Framebuffer" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li>			</ul>
+		</li>
+								</ul>
+					</div>
+				</div>
+			</div>
+		</nav>
+		
+		<nav class="navbar navbar-grey navbar-stick" id="wiki-actions" role="navigation">
+			<div class="container"><div class="row">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#gw-toolbar">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+				</div>
+				<div class="collapse navbar-collapse" id="gw-toolbar">
+					<ul class="nav navbar-nav">
+					<li id="ca-nstab-main" class="selected active"><a href="/wiki/Framebuffer" title="View the content page [c]" accesskey="c">Page</a></li><li id="ca-talk"><a href="/wiki/Talk:Framebuffer" rel="discussion" title="Discussion about the content page [t]" accesskey="t">Discussion</a></li>					</ul>
+							<form action="/index.php" id="searchform" class="navbar-form navbar-right" role="search">
+			<input type='hidden' name="title" value="Special:Search"/>
+
+				<div class="input-group">
+					<input type="search" name="search" placeholder="Search" title="Search Gentoo Wiki [f]" accesskey="f" id="searchInput" class="form-control"/>					<div class="input-group-btn"><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchGoButton" class="searchButton btn btn-default"/><input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton btn btn-default"/></div>
+				</div>
+		</form>
+						<ul class="nav navbar-nav navbar-right hidden-xs">
+					<li id="ca-viewsource"><a href="/index.php?title=Framebuffer&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></li><li class="dropdown">
+						<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">more <span class="caret"></span></a>
+						<ul class="dropdown-menu" role="menu">
+					<li id="ca-history"><a href="/index.php?title=Framebuffer&amp;action=history" title="Past revisions of this page [h]" accesskey="h">History</a></li>							</ul>
+						</li>
+					</ul>
+				</div>
+			</div></div>
+		</nav>
+		</header>
+	
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div id="content" class="mw-body" role="main">
+						<a id="top"></a>
+						
+						<h1 id="firstHeading" class="first-header" lang="en">
+							<span dir="auto">Framebuffer</span>
+						</h1>
+
+						<div id="bodyContent" class="mw-body-content">
+							<div id="siteSub">From Gentoo Wiki</div>
+							<div id="contentSub">
+															</div>
+												                <div id="jump-to-nav"></div>
+					                <a class="mw-jump-link" href="#mw-head">Jump to:navigation</a>
+					                <a class="mw-jump-link" href="#searchInput">Jump to:search</a>
+
+							<div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><div id="infobox-stack" class="list-group" style="width: 25em; float: right; clear: right; font-size: 90%; margin-left: 1em;">
+<div class="list-group-item text-center" style="padding-top: 3px; padding-bottom: 3px; background-color: #463C65; color: white;"><b>Resources</b></div>
+<div id="infobox" class="list-group-item" style="display: flex; align-items: center; padding: 5px; min-height: 3em;"><span style="display: inline-block; width: 3em; overflow: hidden; text-align: center;"><span class="fa fa-wikipedia-w fa-fw fa-2x"></span></span><span><a href="https://en.wikipedia.org/wiki/Framebuffer" class="extiw" title="wikipedia:Framebuffer">Wikipedia</a></span></div>
+</div>
+<p>The <b>framebuffer'</b>s original function is as a video RAM cache to allow more flexibility to (older) video cards.  Many newer cards come with framebuffers on board, which are often already compatible with many operating systems.  Enabling framebuffer support in the Linux kernel will often cause graphical artifacts or black screen displays.  For most newer cards, this option should not be selected when using the LiveDVD.
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Checking_the_console_driver"><span class="tocnumber">1</span> <span class="toctext">Checking the console driver</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#The_kernel_selection"><span class="tocnumber">2</span> <span class="toctext">The kernel selection</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#DRM_framebuffer_drivers"><span class="tocnumber">2.1</span> <span class="toctext">DRM framebuffer drivers</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Early_framebuffer_drivers"><span class="tocnumber">2.2</span> <span class="toctext">Early framebuffer drivers</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-5"><a href="#See_also"><span class="tocnumber">3</span> <span class="toctext">See also</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#External_resources"><span class="tocnumber">4</span> <span class="toctext">External resources</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Checking_the_console_driver">Checking the console driver</span></h2>
+<p>On the boot media:
+</p>
+<div class="cmd-box"><div><code style="color: #ef2929; user-select: none; font-weight: bold;">root <span style="color:royalblue;">#</span></code><code>dmesg | grep fb0</code></div><pre>[   11.388220] fbcon: amdgpudrmfb (fb0) is primary device
+[   11.796455] amdgpu 0000:0a:00.0: [drm] fb0: amdgpudrmfb frame buffer device
+</pre></div>
+<p>In the previous output, fb0 is the primary display. The console will appear here. The frame buffer device tells that is indeed a framebuffer console. fb0: amdgpudrmfb tells that the driver in use is the kernel's AMDGPU DRM FB framebuffer driver.
+</p><p>That is included with the kernel amdgpu driver. No other framebuffer drivers are strictly required but see early console drivers below. 
+</p><p>Other video cards will show something similar.
+</p>
+<div class="alert alert-danger gw-box" style="padding-top: 8px; padding-bottom: 8px;"><strong><i class="fa fa-exclamation-triangle"></i> Warning</strong><br />Users intent on installing nvidia-drivers see the <a href="#Early_framebuffer_drivers">Early framebuffer drivers</a> section below.</div>
+<p>nVidia users may find that the above grep returns nouveaufb. It is not possible to use the kernel nouveau driver and nvidia-drivers
+concurrently. Only the early framebuffer drivers may be selected.
+</p>
+<h2><span class="mw-headline" id="The_kernel_selection">The kernel selection</span></h2>
+<p>Most of the the kernel framebuffer options are for use with hardware over 20 years old. These options almost always interfere with
+modern Direct Render Manager (DRM) provided framebuffers as both will attempt to configure the hardware and neither will work.
+</p>
+<h3><span class="mw-headline" id="DRM_framebuffer_drivers">DRM framebuffer drivers</span></h3>
+<p>For everyone except nvidia-drivers users.
+</p>
+<div class="box-caption"><span class="label" style="margin-right: .5em; background-color: #4E9A06">KERNEL</span> <strong></strong></div> <div class="mw-highlight mw-highlight-lang-text mw-content-ltr" dir="ltr"></div>
+<pre>Device Drivers ---&gt;
+ Graphics support ---&gt;
+  &lt;*&gt; Direct Rendering Manager (XFree86 4.1.0 and higher DRI support) <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_DRM to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_DRM&lt;/code&gt; to find this item.</span></span> ---&gt;
+    [*]   Enable legacy fbdev support for your modesetting driver <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_DRM_FBDEV_EMULATION to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_DRM_FBDEV_EMULATION&lt;/code&gt; to find this item.</span></span>
+    (100)   Overallocation of the fbdev buffer <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_DRM_FBDEV_OVERALLOC to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_DRM_FBDEV_OVERALLOC&lt;/code&gt; to find this item.</span></span>
+</pre>
+<p>Note that the fbdev option is invisible unless the following option is also selected further down in the Graphic support menu:
+</p>
+<div class="box-caption"><span class="label" style="margin-right: .5em; background-color: #4E9A06">KERNEL</span> <strong></strong></div> <div class="mw-highlight mw-highlight-lang-text mw-content-ltr" dir="ltr"></div>
+<pre>Device Drivers ---&gt;
+ Graphics support ---&gt;
+   Frame buffer Devices ---&gt;
+     &lt;*&gt;    Support for frame buffer devices <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_FB to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_FB&lt;/code&gt; to find this item.</span></span> ---&gt;
+</pre>
+<p>Back on the Graphics support menu, choose the DRM driver for the system. Xorg will use this later.
+</p><p>For example, to use AMDGPU:
+</p>
+<div class="box-caption"><span class="label" style="margin-right: .5em; background-color: #4E9A06">KERNEL</span> <strong></strong></div> <div class="mw-highlight mw-highlight-lang-text mw-content-ltr" dir="ltr"></div>
+<pre>Device Drivers ---&gt;
+ Graphics support ---&gt;
+  &lt;*&gt; Direct Rendering Manager (XFree86 4.1.0 and higher DRI support) <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_DRM to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_DRM&lt;/code&gt; to find this item.</span></span> ---&gt;
+    &lt;M&gt; AMD GPU <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_DRM_AMDGPU to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_DRM_AMDGPU&lt;/code&gt; to find this item.</span></span>
+      [ ]   Enable amdgpu support for SI parts  
+      [ ]   Enable amdgpu support for CIK parts  
+      [*]   Always enable userptr write support <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_DRM_AMDGPU_USERPTR to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_DRM_AMDGPU_USERPTR&lt;/code&gt; to find this item.</span></span>
+      [ ]   Force the compiler to throw an error instead of a warning when compiling
+            ACP (Audio CoProcessor) Configuration  ---&gt;  
+            Display Engine Configuration  ---&gt;  
+      [ ]   HSA kernel driver for AMD GPU devices  
+      &lt; &gt; Nouveau (NVIDIA) cards  
+      &lt; &gt; Intel 8xx/9xx/G3x/G4x/HD Graphics  
+      &lt; &gt; Virtual GEM provider  
+      &lt; &gt; Virtual KMS (EXPERIMENTAL)│  
+      &lt; &gt; DRM driver for VMware Virtual GPU  
+      &lt; &gt; Intel GMA500/600/3600/3650 KMS Framebuffer
+</pre>
+<p>There are very few uses for the Virtual drivers.
+</p>
+<div class="alert alert-warning gw-box" style="padding-top: 8px; padding-bottom: 8px;"><strong><i class="fa fa-exclamation-circle"></i> Important</strong><br />Building these drivers as modules (&lt;M&gt;) avoids the requirement to discover and include the required firmware in the kernel.</div>
+<div class="cmd-box"><div><code style="color: #ef2929; user-select: none; font-weight: bold;">root <span style="color:royalblue;">#</span></code><code>emerge --ask sys-kernel/linux-firmware</code></div></div><p>  will install the required firmware.
+</p><h3><span class="mw-headline" id="Early_framebuffer_drivers">Early framebuffer drivers</span></h3>
+<p>Early because the DRM Framebuffer drivers typically require firmware to be loaded which implies that they are often built as loadable modules.
+They, therefore, start sometime later than built in drivers. This mean that the early console messages are lost as the console is blank until the DRM driver is initialized. 
+</p><p>Only four Early Framebuffer Drivers are safe for modern hardware:
+</p>
+<div class="box-caption"><span class="label" style="margin-right: .5em; background-color: #4E9A06">KERNEL</span> <strong></strong></div> <div class="mw-highlight mw-highlight-lang-text mw-content-ltr" dir="ltr"></div>
+<pre>Device Drivers ---&gt;
+ Graphics support ---&gt;
+   Frame buffer Devices ---&gt;
+     &lt;*&gt;    Support for frame buffer devices <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_FB to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_FB&lt;/code&gt; to find this item.</span></span> ---&gt;
+       &lt;*&gt;   VGA 16-color graphics support <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_GB_VGA16 to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_GB_VGA16&lt;/code&gt; to find this item.</span></span>
+       [*]   VESA VGA graphics support <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_FB_VESA to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_FB_VESA&lt;/code&gt; to find this item.</span></span>
+       [*]   EFI-based Framebuffer Support <span class="smw-highlighter" data-type="8" data-state="inline" data-title="Note" title="Search for CONFIG_FB_EFI to find this item."><span class="smwtticon note"></span><span class="smwttcontent"><a href="/wiki/Kernel/Configuration#Search_modules" title="Kernel/Configuration">Search</a> for &lt;code&gt;CONFIG_FB_EFI&lt;/code&gt; to find this item.</span></span>
+</pre>
+<p>It is safe to choose them all as none of then try to control the hardware. The kernel will pick and choose at boot time.
+</p>
+<div class="alert alert-warning gw-box" style="padding-top: 8px; padding-bottom: 8px;"><strong><i class="fa fa-exclamation-circle"></i> Important</strong><br />All the others must be disabled.</div><p>
+To later use a compiled framebuffer different than the default, like one supporting Tux for every online CPU, pass the <a href="/wiki/Kernel/Command-line_parameters#Available_options" title="Kernel/Command-line parameters">command-line parameter</a> when booting. </p><div class="thumb tright"><div class="thumbinner" style="width:302px;"><a href="/wiki/File:IMG_20250727_094354.jpg" class="image"><img alt="" src="/images/thumb/1/10/IMG_20250727_094354.jpg/300px-IMG_20250727_094354.jpg" decoding="async" width="300" height="135" class="thumbimage" srcset="/images/thumb/1/10/IMG_20250727_094354.jpg/450px-IMG_20250727_094354.jpg 1.5x, /images/thumb/1/10/IMG_20250727_094354.jpg/600px-IMG_20250727_094354.jpg 2x" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/wiki/File:IMG_20250727_094354.jpg" class="internal" title="Enlarge"></a></div>Tux for every online CPU</div></div></div>
+<h2><span class="mw-headline" id="See_also">See also</span></h2>
+<ul><li><a href="/wiki/Intel" title="Intel">Intel</a> — the open source graphics driver for Intel GMA on-board graphics cards and Intel iGPU and Intel Arc dedicated graphics cards, starting with the Intel 810.</li>
+<li><a href="/wiki/Nouveau" title="Nouveau">Nouveau</a> — an open source driver for <a href="/wiki/NVIDIA" title="NVIDIA">NVIDIA</a> graphic cards.</li>
+<li><a href="/wiki/Radeon" title="Radeon">Radeon</a> — a family of <i>open source</i> graphics drivers for <i>older</i> AMD/ATI Radeon graphics cards.</li>
+<li><a href="/wiki/Xorg/Guide#Verify_legacy_framebuffer_drivers_have_been_disabled" title="Xorg/Guide">Xorg/Guide</a> — Verify legacy framebuffer drivers have been disabled</li></ul>
+<h2><span class="mw-headline" id="External_resources">External resources</span></h2>
+<ul><li><a rel="nofollow" class="external free" href="https://forums.gentoo.org/viewtopic-p-8111658.html#8111658">https://forums.gentoo.org/viewtopic-p-8111658.html#8111658</a></li></ul>
+<!-- 
+NewPP limit report
+Cached time: 20260130062606
+Cache expiry: 86400
+Dynamic content: false
+Complications: []
+[SMW] In‐text annotation parser time: 0 seconds
+CPU time usage: 0.076 seconds
+Real time usage: 0.129 seconds
+Preprocessor visited node count: 1000/1000000
+Post‐expand include size: 21909/4194304 bytes
+Template argument size: 4256/4194304 bytes
+Highest expansion depth: 14/40
+Expensive parser function count: 5/150
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 661/5000000 bytes
+Lua time usage: 0.020/7 seconds
+Lua virtual size: 4.68 MB/50 MB
+Lua estimated memory usage: 0 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  108.528      1 -total
+ 39.81%   43.207      1 Template:InfoBox_stack
+ 38.32%   41.592      1 Template:InfoBox_wikipedia
+ 36.92%   40.072      1 Template:InfoBox
+ 33.89%   36.777      3 Template:Anchor
+ 32.46%   35.232      1 Template:InfoBox_header
+ 22.69%   24.625      3 Template:See_also
+ 14.58%   15.825     11 Template:KEntry
+  8.81%    9.556      2 Template:RootCmd
+  5.39%    5.852      2 Template:GenericCmd
+-->
+
+<!-- Saved in parser cache with key gentoo?hwiki:pcache:idhash:1312-0!dateformat=default and timestamp 20260130062606 and revision id 1407110
+ -->
+</div></div><div class="printfooter">
+Retrieved from "<a dir="ltr" href="https://wiki.gentoo.org/index.php?title=Framebuffer&amp;oldid=1407110">https://wiki.gentoo.org/index.php?title=Framebuffer&amp;oldid=1407110</a>"</div>
+<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Category</a>: <ul><li><a href="/wiki/Category:Video_cards" title="Category:Video cards">Video cards</a></li></ul></div></div>						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+			<footer>
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12 col-md-offset-2 col-md-7">
+											<div class="spacer"></div>
+						<ul id="f-list">
+							<li id="lastmod>"> This page was last edited on 27 July 2025, at 09:05.</li><li id="privacy>"><a href="/wiki/Gentoo_Wiki:Privacy_policy" class="mw-redirect" title="Gentoo Wiki:Privacy policy">Privacy policy</a></li><li id="about>"><a href="/wiki/Gentoo_Wiki:About" title="Gentoo Wiki:About">About Gentoo Wiki</a></li><li id="disclaimer>"><a href="/wiki/Gentoo_Wiki:General_disclaimer" title="Gentoo Wiki:General disclaimer">Disclaimers</a></li>						</ul>
+									</div>
+				<div class="col-xs-12 col-md-3">
+					<!-- No questions or comments, the Wiki has enough information on how to contact us. -->
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-xs-3 col-md-2">
+					<ul class="footerlinks three-icons">
+						<li><a href="https://twitter.com/gentoo" title="@Gentoo on Twitter"><span class="fa fa-twitter fa-fw"></span></a></li>
+						<li><a href="https://www.facebook.com/gentoo.org" title="Gentoo on Facebook"><span class="fa fa-facebook fa-fw"></span></a></li>
+						<li></li>
+					</ul>
+				</div>
+				<div class="col-xs-9 col-md-9">
+					<strong>&copy; 2001&ndash;2026 Gentoo Authors</strong><br />
+					<small>
+						Gentoo is a trademark of the Gentoo Foundation, Inc. and of Förderverein Gentoo e.V.
+						The contents of this document, unless otherwise expressly stated, are licensed under the
+						<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC-BY-SA-4.0</a> license.
+						The <a href="https://www.gentoo.org/inside-gentoo/foundation/name-logo-guidelines.html">Gentoo Name and Logo Usage Guidelines</a> apply.
+					</small>
+				</div>
+			</div>
+		</div>
+	</footer>
+	
+<script>
+function defer(method) {
+    if (window.jQuery) {
+        method();
+    } else {
+        setTimeout(function() { defer(method) }, 50);
+    }
+}
+defer(function() { mw.loader.load( 'https://assets.gentoo.org/tyrian/bootstrap.min.js'); });
+</script>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0},"limitreport":{"cputime":"0.076","walltime":"0.129","ppvisitednodes":{"value":1000,"limit":1000000},"postexpandincludesize":{"value":21909,"limit":4194304},"templateargumentsize":{"value":4256,"limit":4194304},"expansiondepth":{"value":14,"limit":40},"expensivefunctioncount":{"value":5,"limit":150},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":661,"limit":5000000},"timingprofile":["100.00%  108.528      1 -total"," 39.81%   43.207      1 Template:InfoBox_stack"," 38.32%   41.592      1 Template:InfoBox_wikipedia"," 36.92%   40.072      1 Template:InfoBox"," 33.89%   36.777      3 Template:Anchor"," 32.46%   35.232      1 Template:InfoBox_header"," 22.69%   24.625      3 Template:See_also"," 14.58%   15.825     11 Template:KEntry","  8.81%    9.556      2 Template:RootCmd","  5.39%    5.852      2 Template:GenericCmd"]},"scribunto":{"limitreport-timeusage":{"value":"0.020","limit":"7"},"limitreport-virtmemusage":{"value":4902912,"limit":52428800},"limitreport-estmemusage":0},"cachereport":{"timestamp":"20260130062606","ttl":86400,"transientcontent":false}}});mw.config.set({"wgBackendResponseTime":135});});</script></body></html>
